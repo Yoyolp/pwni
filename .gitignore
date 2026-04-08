@@ -1,0 +1,17 @@
+venv/
+test/
+test_backup/
+
+# Python 字节码和缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+
+# 构建文件
+dist/
+build/
+*.spec
