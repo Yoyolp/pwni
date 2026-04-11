@@ -99,9 +99,7 @@ pwni fix -l ./test/libc.so.6 -b ./test/pwn -o ./output
     └── ld-linux-x86-64.so.2
 ```
 
-:::important
 注意：本工具目前仅支持 Ubuntu 发行版的 libc，其他发行版的支持将在后续版本添加
-:::
 
 如何编译
 ```

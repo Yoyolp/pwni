@@ -30,6 +30,7 @@ class LibcManager:
         glibc_all_in_one_path: glibc-all-in-one 的路径（可选）
         cache_dir: 缓存目录（默认 ~/.cache/pwni-cache)
     """
+    # TODO:
     self.glibcPath = Path(glibc_all_in_one_Path) if glibc_all_in_one_Path else None
 
     # 设置缓存目录 
@@ -215,8 +216,7 @@ class LibcManager:
 
     finally:
       shutil.rmtree(extractDir, ignore_errors = True)
-    
-  
+     
   def downloadLibc(self, info: libcInfo, force: bool = False) -> Optional[Path]:
     """下载并缓存 libc 和 ld"""
     
